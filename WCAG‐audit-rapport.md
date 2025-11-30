@@ -1,6 +1,6 @@
 # Resultaten Lighthouse-test
 
-Deze Lighthouse-test is uitgevoerd op de desktop-versie van [de website van bever](bever.nl).
+Deze Lighthouse-test is uitgevoerd op de desktop-versie van [Bever](https://www.bever.nl/).
 
 <img width="530" height="660" alt="Een score van 81 op de Lighthouse-test van Bever.nl" src="https://github.com/user-attachments/assets/05eeedf5-e665-4f6a-ae31-14a5b32b2656" />
 
