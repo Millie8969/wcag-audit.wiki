@@ -1,4 +1,4 @@
-# Score van de Lighthouse-test
+# Resultaten Lighthouse-test
 
 Deze Lighthouse-test is uitgevoerd op de desktop-versie van de website van Bever 
 
