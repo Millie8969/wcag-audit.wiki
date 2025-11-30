@@ -61,4 +61,4 @@ Ten slotte worden de social media links voorgelezen als 'bevernl link'. Ook dit 
 
 De interactieve elementen worden grotendeels maar niet allemaal gelezen door de screen reader. Met name de losse product-cards lijken overgeslagen te worden door de screen reader. Dit heeft hoogstwaarschijnlijk te maken met welke tags die HTML-elementen zijn gemaakt.
 
-Daarna de headings. Die beginnen niet met een h1-element zoals dat verwacht zou worden volgens de richtlijnen, maar met een h2-element. Voor de rest wordt wel iedere heading correct voorgelezen door de screen reader. Over het algemeen zou een gebruiker dus over de hele site moeten kunnen navigeren om te vinden wat ze zoeken.
+Daarna de headings. Die beginnen niet met een h1-element zoals dat verwacht zou worden volgens de richtlijnen, maar met een h2-element. Voor de rest wordt wel iedere heading correct voorgelezen door de screen reader, met nuttige beschrijvingen voor de gebruiker. Over het algemeen zou een gebruiker dus over de hele site moeten kunnen navigeren om te vinden wat ze zoeken.
