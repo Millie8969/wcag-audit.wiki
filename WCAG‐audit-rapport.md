@@ -2,7 +2,7 @@
 
 Deze Lighthouse-test is uitgevoerd op de desktop-versie van de website van Bever 
 
-<img width="530" height="660" alt="Een score van 81 op de toegankelijkheidstest van Bever.nl" src="https://github.com/user-attachments/assets/05eeedf5-e665-4f6a-ae31-14a5b32b2656" />
+<img width="530" height="660" alt="Een score van 81 op de Lighthouse-test van Bever.nl" src="https://github.com/user-attachments/assets/05eeedf5-e665-4f6a-ae31-14a5b32b2656" />
 
 De site krijgt een score van 81. Een paar opvallende problemen zijn uit de test naar voren gekomen:
 
