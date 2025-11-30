@@ -19,7 +19,7 @@ Hiermee kunnen gebruikers van een website die afhankelijk zijn van een schermlez
 
 Gebruikte bron voor oplossing: [Deque University: Links must have discernible text](https://dequeuniversity.com/rules/axe/4.10/link-name)
 
-* Kopelementen worden niet weergegeven in aflopende volgorde: er wordt als eerste heading een <h4> gebruikt. Dit zou logischerwijs een <h1> moeten zijn, aangezien die als eerst dient te komen. Een simpele oplossing zou zijn om deze <h4> te vervangen door een <h1> en om die dan met verschillende soorten styling aan te passen naar wens.
+* Kopelementen worden niet weergegeven in aflopende volgorde: er wordt als eerste heading een h4 gebruikt. Dit zou logischerwijs een h1 moeten zijn, aangezien die als eerst dient te komen. Een simpele oplossing zou zijn om dit te vervangen door een h1 en om die dan met verschillende soorten styling aan te passen naar wens.
 
 
 De Lighthouse-test heeft echter ook een paar opvallende dingen wél als goed bevonden. Een paar daarvan zijn de volgende:
@@ -28,7 +28,7 @@ De Lighthouse-test heeft echter ook een paar opvallende dingen wél als goed bev
 
 * De contrastverhouding van achtergrond- en voorgrondkleuren is voldoende: in Sprint 3 hebben we geleerd dat kleur ook een onderdeel is van hoe toegankelijk een website nou precies is. In het contrast-gedeelte van de Lighthouse-test is dit als 'voldoende' bevonden.
 
-* <html>-element bevat een [lang]-kenmerk: het bestand heeft een geldig [lang]-kenmerk, waardoor gebruikers die afhankelijk zijn van een schermlezer de pagina correct aangekondigd krijgen door hun schermlezer. Anders gaat de schermlezer namelijk door in de standaardtaal die gedefinieerd is voor de schermlezer, waardoor de pagina een stuk minder bruikbaar wordt voor de gebruiker.
+* html-element bevat een [lang]-kenmerk: het bestand heeft een geldig [lang]-kenmerk, waardoor gebruikers die afhankelijk zijn van een schermlezer de pagina correct aangekondigd krijgen door hun schermlezer. Anders gaat de schermlezer namelijk door in de standaardtaal die gedefinieerd is voor de schermlezer, waardoor de pagina een stuk minder bruikbaar wordt voor de gebruiker.
 
 * Afbeeldingselementen hebben geen [alt]-kenmerken die overbodige tekst bevatten: een goede [alt]-tekst hoort bij iedere afbeelding, zodat ook gebruikers met een schermlezer goed kunnen begrijpen waar de foto over gaat, zelfs als ze de foto niet kunnen zien. Maar sommigen raken overijverig en schrijven daarbij al snel te veel tekst bij een afbeelding uit. Het is verrassend om te zien dat dat bij bever.nl niet het geval is.
 
@@ -61,4 +61,4 @@ Ten slotte worden de social media links voorgelezen als 'bevernl link'. Ook dit 
 
 De interactieve elementen worden grotendeels maar niet allemaal gelezen door de screen reader. Met name de losse product-cards lijken overgeslagen te worden door de screen reader. Dit heeft hoogstwaarschijnlijk te maken met welke tags die HTML-elementen zijn gemaakt.
 
-Daarna de headings. Die beginnen niet met een <h1>-element zoals dat verwacht zou worden volgens de richtlijnen, maar met een <h2>-element. Voor de rest wordt wel iedere heading correct voorgelezen door de screen reader. Over het algemeen zou een gebruiker dus over de hele site moeten kunnen navigeren om te vinden wat ze zoeken.
+Daarna de headings. Die beginnen niet met een h1-element zoals dat verwacht zou worden volgens de richtlijnen, maar met een h2-element. Voor de rest wordt wel iedere heading correct voorgelezen door de screen reader. Over het algemeen zou een gebruiker dus over de hele site moeten kunnen navigeren om te vinden wat ze zoeken.
